@@ -23,6 +23,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 - Racer: portrait pseudo-3D roguelike racer (still a codename). Deterministic Rust core and Godot 4.7 via gdext.
 - [godot-xdg-portals](https://github.com/KevinTCoughlin/godot-xdg-portals): Linux desktop portals for Godot (GameMode, idle inhibition, power saver, opening URIs, notifications), including Flatpak.
 - [godot-device-power](https://github.com/KevinTCoughlin/godot-device-power): frame cap and refresh rate from power source, battery saver, thermal status, and Android game mode.
+- [gdslim](https://github.com/KevinTCoughlin/gdslim): prototype for smaller Godot 4.8 exports. The analyze command writes a build profile that disables engine classes and build options the project does not use. On [magic-square](https://github.com/KevinTCoughlin/magic-square), a UI-only game, the safe web preset was pixel-identical to the official build, with a smaller brotli download.
 
 #### Game servers
 
@@ -34,6 +35,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 #### Libraries
 
 - [lazydeck](https://github.com/KevinTCoughlin/lazydeck): terminal UI for a fleet of Steam Deck and Steam Machine devkits. [Homebrew tap](https://github.com/KevinTCoughlin/homebrew-lazydeck). Site: [lazydeck.dev](https://lazydeck.dev/).
+- [lazyadb](https://github.com/KevinTCoughlin/lazyadb): lazydocker-style terminal UI for a fleet of Android devices. Every attached phone, tablet, emulator, and wireless target in one keyboard-driven panel, with their logcat streams merged into one tagged view. The status is early, and the current release is v0.3.1.
 - [citibike](https://github.com/cascadiacollections/citibike): Node.js client for Citi Bike's GBFS feeds (station information and live availability). 3.0.0 shipped in November 2026. A Cloudflare Worker proxies station status for the docs site.
 - [randomuser](https://github.com/cascadiacollections/randomuser): small Node.js client for the randomuser.me API.
 - [fluentui-compat](https://github.com/cascadiacollections/fluentui-compat): Rush monorepo of Fluent UI React helpers focused on render performance.
