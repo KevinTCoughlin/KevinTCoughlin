@@ -35,7 +35,8 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 #### Libraries
 
 - [lazydeck](https://github.com/KevinTCoughlin/lazydeck): terminal UI for a fleet of Steam Deck and Steam Machine devkits. [Homebrew tap](https://github.com/KevinTCoughlin/homebrew-lazydeck). Site: [lazydeck.dev](https://lazydeck.dev/).
-- [lazyadb](https://github.com/KevinTCoughlin/lazyadb): lazydocker-style terminal UI for a fleet of Android devices. Every attached phone, tablet, emulator, and wireless target in one keyboard-driven panel, with their logcat streams merged into one tagged view. The status is early, and the current release is v0.3.1.
+- [lazyadb](https://github.com/KevinTCoughlin/lazyadb): lazydocker-style terminal UI for a fleet of Android devices. Every attached phone, tablet, emulator, and wireless target in one keyboard-driven panel, with their logcat streams merged into one tagged view. The status is early, and the current release is v0.4.3.
+- [rattle-action](https://github.com/KevinTCoughlin/rattle-action): reusable GitHub Action and workflow that compile the same Rust-dialect crate with rustc/cargo and with proved rattle, then fail if the harness stdout digests diverge. Tagged v1.
 - [citibike](https://github.com/cascadiacollections/citibike): Node.js client for Citi Bike's GBFS feeds (station information and live availability). 3.0.0 shipped in November 2026. A Cloudflare Worker proxies station status for the docs site.
 - [randomuser](https://github.com/cascadiacollections/randomuser): small Node.js client for the randomuser.me API.
 - [fluentui-compat](https://github.com/cascadiacollections/fluentui-compat): Rush monorepo of Fluent UI React helpers focused on render performance.
