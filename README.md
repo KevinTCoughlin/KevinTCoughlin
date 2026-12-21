@@ -12,15 +12,18 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 - [Android](https://github.com/cascadiacollections/shoutkit-android): Kotlin, including Android TV and Wear OS. The FOSS build has no Google services, and the signed GitHub nightlies use it. An F-Droid recipe is in the repo; no listing has been submitted.
 - [Browser](https://github.com/cascadiacollections/shoutkit-browser-extension): search and play in Chrome or Edge. The stream keeps running after the popup closes.
 - [radio-slate](https://github.com/KevinTCoughlin/radio-slate): a local Linux player, with a tray menu and MPRIS so media keys work.
+- [shoutkit.koplugin](https://github.com/KevinTCoughlin/shoutkit.koplugin): internet radio for KOReader, with Radio-Browser discovery, ICY metadata, and pluggable audio backends.
 
 #### Podcasts
 
 - [Podr](https://github.com/cascadiacollections/podr): Preact podcast player at [podrapp.com](https://podrapp.com), built with Heft and Rushstack, hosted on Cloudflare Pages. It targets WCAG 2.1 AA.
+- [podcast.koplugin](https://github.com/KevinTCoughlin/podcast.koplugin): podcast subscriptions, episode downloads, and playback for KOReader.
 
 #### Games
 
 - [Saltline](https://github.com/cascadiacollections/saltline): artillery roguelike. Rust simulation, Godot 4.8 via gdext. The Android release APK uses a custom stripped Godot engine.
-- Racer: portrait pseudo-3D roguelike racer (still a codename). Deterministic Rust core and Godot 4.7 via gdext.
+- [Racer](https://github.com/cascadiacollections/racer): portrait pseudo-3D roguelike racer (still a codename). Deterministic Rust core and Godot 4.7 via gdext.
+- [Paddle Quest](https://github.com/cascadiacollections/paddlequest): solo wall-bounce paddle-ball demo for Meta Quest 3 / 3S, built with Godot 4.8 and OpenXR.
 - [godot-xdg-portals](https://github.com/KevinTCoughlin/godot-xdg-portals): Linux desktop portals for Godot (GameMode, idle inhibition, power saver, opening URIs, notifications), including Flatpak.
 - [godot-device-power](https://github.com/KevinTCoughlin/godot-device-power): frame cap and refresh rate from power source, battery saver, thermal status, and Android game mode.
 - [gdslim](https://github.com/KevinTCoughlin/gdslim): prototype for smaller Godot 4.8 exports. The analyze command writes a build profile that disables engine classes and build options the project does not use. On [magic-square](https://github.com/KevinTCoughlin/magic-square), a UI-only game, the safe web preset was pixel-identical to the official build, with a smaller brotli download.
@@ -28,6 +31,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 #### Game servers
 
 - [cs-server](https://github.com/KevinTCoughlin/cs-server): Counter-Strike 1.6 ScoutzKnivez on the ReHLDS stack, with rootless Podman Quadlets, AMX Mod X, and images on GHCR.
+- [i386-arm64-kit](https://github.com/KevinTCoughlin/i386-arm64-kit): run 32-bit x86 game servers in containers on Apple silicon using qemu-i386.
 - [minecraft-server](https://github.com/KevinTCoughlin/minecraft-server): Paper 26.3, with Kotlin plugins, in Docker.
 - [mc-dad-server](https://github.com/KevinTCoughlin/mc-dad-server): a Go installer for a Paper server in about two minutes. The current release runs Paper 26.3 on Java 25.
 - [deathban-pro](https://github.com/KevinTCoughlin/deathban-pro): Paper plugin for escalating death bans. The current alpha targets Paper 26.3 on Java 25.
@@ -40,7 +44,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 - [citibike](https://github.com/cascadiacollections/citibike): Node.js client for Citi Bike's GBFS feeds (station information and live availability). 3.0.0 shipped in November 2026. A Cloudflare Worker proxies station status for the docs site.
 - [randomuser](https://github.com/cascadiacollections/randomuser): small Node.js client for the randomuser.me API.
 - [fluentui-compat](https://github.com/cascadiacollections/fluentui-compat): Rush monorepo of Fluent UI React helpers focused on render performance.
-- [Bauhaus](https://github.com/cascadiacollections/bauhaus): daily style-transfer art from CC0 museum collections, served by a [Cloudflare Worker](https://bauhaus.cascadiacollections.workers.dev/api/today). The [Android app](https://github.com/cascadiacollections/bauhaus-android) sets that image as wallpaper and ships a FOSS build.
+- [Bauhaus](https://github.com/cascadiacollections/bauhaus): daily style-transfer art from CC0 museum collections, served by a [Cloudflare Worker](https://bauhaus.cascadiacollections.workers.dev/api/today). The [Android app](https://github.com/cascadiacollections/bauhaus-android) sets that image as wallpaper and ships a FOSS build, and [bauhaus-tv](https://github.com/KevinTCoughlin/bauhaus-tv) shows it full-screen on Apple TV, iOS, and macOS.
 
 #### Sites
 
@@ -48,7 +52,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 
 #### Working on now
 
-ShoutKit on Apple and Android: fuzzing the parsers, a manual TestFlight archive workflow, and Mac Catalyst AirPlay through AudioStreaming 1.5.0. Saltline is on Godot 4.8, including a low-processor mode that presents no frames while play is still. Racer is still the portrait racer. [godot-perfetto](https://github.com/KevinTCoughlin/godot-perfetto) 0.3.0 writes Perfetto traces from GDScript on stock Godot 4 export templates.
+ShoutKit on Apple and Android: fuzzing the parsers, a manual TestFlight archive workflow, and Mac Catalyst AirPlay through AudioStreaming 1.5.0. Saltline is on Godot 4.8, including a low-processor mode that presents no frames while play is still. Racer is still the portrait racer. [godot-perfetto](https://github.com/KevinTCoughlin/godot-perfetto) 0.4.0 writes Perfetto traces from GDScript on stock Godot 4 export templates.
 
 Oxlint is on the active TypeScript repos as of December 2026. Podr and randomuser run it before ESLint. citibike and the ShoutKit browser extension lint with Oxlint alone. fluentui-compat uses it in the Rush monorepo.
 
