@@ -11,7 +11,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 - [Apple](https://github.com/cascadiacollections/shoutkit): iPhone, iPad, Mac, Apple Watch, and Apple TV, in Swift. Public [TestFlight](https://testflight.apple.com/join/ZBSBTbRU) beta (0.5.1).
 - [Android](https://github.com/cascadiacollections/shoutkit-android): Kotlin, including Android TV and Wear OS. The FOSS build has no Google services, and the signed GitHub nightlies use it. An F-Droid recipe is in the repo; no listing has been submitted.
 - [Browser](https://github.com/cascadiacollections/shoutkit-browser-extension): search and play in Chrome or Edge. The stream keeps running after the popup closes.
-- [radio-slate](https://github.com/KevinTCoughlin/radio-slate): a local Linux player, with a tray menu and MPRIS so media keys work.
+- [radio-slate](https://github.com/KevinTCoughlin/radio-slate): a free internet radio player for macOS, Linux, and Windows, with a command line player and a Linux tray.
 - [shoutkit.koplugin](https://github.com/KevinTCoughlin/shoutkit.koplugin): internet radio for KOReader, with Radio-Browser discovery, ICY metadata, and pluggable audio backends.
 
 #### Podcasts
@@ -22,7 +22,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 #### Games
 
 - [Saltline](https://github.com/cascadiacollections/saltline): artillery roguelike. Rust simulation, Godot 4.8 via gdext. The Android release APK uses a custom stripped Godot engine.
-- [Racer](https://github.com/cascadiacollections/racer): portrait pseudo-3D roguelike racer (still a codename). Deterministic Rust core and Godot 4.7 via gdext.
+- [Racer](https://github.com/cascadiacollections/racer): portrait pseudo-3D roguelike racer (still a codename). Deterministic Rust core and Godot 4.8 via gdext.
 - [Paddle Quest](https://github.com/cascadiacollections/paddlequest): solo wall-bounce paddle-ball demo for Meta Quest 3 / 3S, built with Godot 4.8 and OpenXR.
 - [godot-xdg-portals](https://github.com/KevinTCoughlin/godot-xdg-portals): Linux desktop portals for Godot (GameMode, idle inhibition, power saver, opening URIs, notifications), including Flatpak.
 - [godot-device-power](https://github.com/KevinTCoughlin/godot-device-power): frame cap and refresh rate from power source, battery saver, thermal status, and Android game mode.
@@ -39,7 +39,7 @@ Making useful things for curious people, from the Pacific Northwest. Most of it 
 #### Libraries
 
 - [lazydeck](https://github.com/KevinTCoughlin/lazydeck): terminal UI for a fleet of Steam Deck and Steam Machine devkits. [Homebrew tap](https://github.com/KevinTCoughlin/homebrew-lazydeck). Site: [lazydeck.dev](https://lazydeck.dev/).
-- [lazyadb](https://github.com/KevinTCoughlin/lazyadb): lazydocker-style terminal UI for a fleet of Android devices. Every attached phone, tablet, emulator, and wireless target in one keyboard-driven panel, with their logcat streams merged into one tagged view. The status is early, and the current release is v0.4.3.
+- [lazyadb](https://github.com/KevinTCoughlin/lazyadb): lazydocker-style terminal UI for a fleet of Android devices. Every attached phone, tablet, emulator, and wireless target in one keyboard-driven panel, with their logcat streams merged into one tagged view. The status is early, and the current release is v0.4.9.
 - [rattle-action](https://github.com/KevinTCoughlin/rattle-action): reusable GitHub Action and workflow that compile the same Rust-dialect crate with rustc/cargo and with proved rattle, then fail if the harness stdout digests diverge. Tagged v1.
 - [citibike](https://github.com/cascadiacollections/citibike): Node.js client for Citi Bike's GBFS feeds (station information and live availability). 3.0.0 shipped in November 2026. A Cloudflare Worker proxies station status for the docs site.
 - [randomuser](https://github.com/cascadiacollections/randomuser): small Node.js client for the randomuser.me API.
